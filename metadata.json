@@ -1,0 +1,10 @@
+{
+  "name": "Copy of gestion de stock v",
+  "description": "MANAGING NACER CARS",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
